@@ -4,14 +4,14 @@ type LinkItem = { label: string; href: string; description?: string };
 
 const weekendProjects: LinkItem[] = [
   {
+    label: "Riff",
+    href: "https://riffuxr.com/",
+    description: "AI user research for fast-moving teams.",
+  },
+  {
     label: "DropTexts",
     href: "https://www.droptexts.com/",
     description: "Helping creators sell out faster.",
-  },
-  {
-    label: "DownToPair",
-    href: "https://www.downtopair.com/",
-    description: "Building alone is hard, pair up and push forward.",
   },
   {
     label: "CalendarByAI",
@@ -22,6 +22,11 @@ const weekendProjects: LinkItem[] = [
     label: "DesignEngJobs",
     href: "https://www.designengjobs.com/",
     description: "Job board for Design Engineers.",
+  },
+  {
+    label: "DownToPair",
+    href: "https://www.downtopair.com/",
+    description: "Building alone is hard, pair up and push forward.",
   },
 ];
 
@@ -61,8 +66,8 @@ export function Intro() {
       </p>
 
       <p>
-        In my free time, I travel (38 countries), train jiu jitsu, and tinker
-        towards the perfect pour-over.
+        In my free time, I love to travel, train jiu jitsu, and tinker towards
+        the perfect pour-over.
       </p>
 
       <section className="space-y-1">
