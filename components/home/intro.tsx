@@ -66,8 +66,8 @@ export function Intro() {
       </p>
 
       <p>
-        In my free time, I love to travel, train jiu jitsu, and tinker towards
-        the perfect pour-over.
+        In my free time, I travel, train jiu jitsu, and tinker towards the
+        perfect pourover.
       </p>
 
       <section className="space-y-1">
